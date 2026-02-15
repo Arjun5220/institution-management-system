@@ -1,0 +1,27 @@
+# Python
+backendvenv
+backend__pycache__
+backenddb.sqlite3
+backend.pyc
+
+# Django
+backend.env
+backendstaticfiles
+
+# Node
+frontendnode_modules
+frontenddist
+
+# Vite
+frontend.vite
+
+# Environment
+.env
+.env.
+
+# VSCode
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
